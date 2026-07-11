@@ -33,6 +33,7 @@ open _build/html/index.html  # Windows: start _build/html/index.html
 🚀 Автопубликация документации
 Документация автоматически собирается и публикуется на GitHub Pages при каждом коммите в ветку main.
 
+
 🛠️ Основные команды разработки
 
 <img width="619" height="226" alt="image" src="https://github.com/user-attachments/assets/79269a9b-c3bd-4d94-8717-3626fc529d85" />
